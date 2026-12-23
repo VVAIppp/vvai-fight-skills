@@ -1,0 +1,4 @@
+interface:
+  display_name: "二维热血动画导演系统"
+  short_description: "把剧本、诗词和参考图写成每段四十五秒、能直接投喂视频模型的热血打斗提示词，并对着成片迭代"
+  default_prompt: "使用 $vvai-anime-fight-director 读取完整剧本与允许的参考素材，按每段45秒写出可直接复制的中文视频提示词，并用检查脚本验过。"

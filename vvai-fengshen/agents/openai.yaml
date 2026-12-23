@@ -1,0 +1,4 @@
+interface:
+  display_name: "vvai-封神 · 人物对决剧本"
+  short_description: "把两位历史人物写成一场只有他们俩才打得起来的超燃对决剧本，支持点名、找对手和随机抽签"
+  default_prompt: "使用 $vvai-fengshen 写一场两个人的对决剧本：先查史料，再做神格卡，给我三个方向选。"
